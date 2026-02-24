@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر سفّاء للشموع | Saffae Candle's</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🕯️</span>
+                <div class="logo-text">
+                    <h1>Saffae Candle's</h1>
+                    <p>Premium Candles</p>
+                </div>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">الرئيسية</a></li>
+                    <li><a href="#products">المنتجات</a></li>
+                    <li><a href="#about">عن المتجر</a></li>
+                    <li><a href="#contact">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-subtitle">مرحباً بكم في عالم الأناقة والهدوء</span>
+                <h2 class="hero-title">شموع فاخرة<br>تُضيء momentsك</h2>
+                <p class="hero-description">
+                    اكتشف تشكيلتنا الحصرية من الشموع العطرية المصنوعة يدوياً
+                    بأفضل المواد الطبيعية لإضفاء أجواء ساحرة على منزلك
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">تصفح المنتجات</a>
+                    <a href="#about" class="btn btn-secondary">اعرف أكثر</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="candle-showcase">
+                    <div class="main-candle">
+                        <div class="candle-body"></div>
+                        <div class="candle-flame">
+                            <div class="flame-inner"></div>
+                        </div>
+                        <div class="candle-glow"></div>
+                    </div>
+                    <div class="floating-candle candle-1"></div>
+                    <div class="floating-candle candle-2"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>مواد طبيعية 100%</h3>
+                    <p>صنوعة من الشمع الطبيعي والزيوت الأساسية النقية</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3>صناعة يدوية</h3>
+                    <p>كل شمعة مصنوعة بدقة وعناية فائقة</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>إشعال طويل</h3>
+                    <p>شموع تدوم لساعات طويلة من الإشعال المتواصل</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>توصيل سريع</h3>
+                    <p>توصيل لجميع المناطق في أسرع وقت</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">مجموعتنا المميزة</span>
+                <h2 class="section-title">أفضل منتجاتنا</h2>
+                <p class="section-description">
+                    اختر من تشكيلتنا الواسعة من الشموع العطرية الفاخرة
+                </p>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 - Elegant White Candle -->
+                <div class="product-card" onclick="openProductModal('elegant')">
+                    <div class="product-image">
+                        <span class="product-badge">عرض خاص</span>
+                        <img src="image4.jpg" alt="شمعة بيضاء أنيقة" class="product-img"
+                            onerror="this.style.display='none'">
+                        <div class="product-overlay">
+                            <span class="view-details">شاهد التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">شمعة بيضاء أنيقة</h3>
+                        <p class="product-fragrance">White Rose - وردة بيضاء</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">40 DH</span>
+                            <a href="https://wa.me/212656193337?text=مرحباً، أريد طلب شمعة بيضاء أنيقة بسعر 40DH"
+                                target="_blank" class="whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 - Moon Candle -->
+                <div class="product-card" onclick="openProductModal('moon')">
+                    <div class="product-image">
+                        <span class="product-badge">جديد</span>
+                        <img src="image3.jpg" alt="شمعة قمر" class="product-img" onerror="this.style.display='none'">
+                        <div class="product-overlay">
+                            <span class="view-details">شاهد التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">شمعة قمر</h3>
+                        <p class="product-fragrance">Moonlight - ضوء القمر</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">40 MAD</span>
+                            <a href="https://wa.me/212656193337?text=مرحباً، أريد طلب شمعة قمر بسعر 40MAD"
+                                target="_blank" class="whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 - Heart Candle -->
+                <div class="product-card" onclick="openProductModal('heart')">
+                    <div class="product-image">
+                        <span class="product-badge">عرض خاص</span>
+                        <img src="candle.jpg" alt="شمعة على شكل قلب" class="product-img"
+                            onerror="this.style.display='none'">
+                        <div class="product-overlay">
+                            <span class="view-details">شاهد التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">شمعة على شكل قلب</h3>
+                        <p class="product-fragrance">Red Velvet - أحمر مخملي</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">50 MAD</span>
+                            <a href="https://wa.me/212656193337?text=مرحباً، أريد طلب شمعة على شكل قلب بسعر 50MAD"
+                                target="_blank" class="whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 - Lavender -->
+                <div class="product-card" onclick="openProductModal('lavender')">
+                    <div class="product-image">
+                        <span class="product-badge">الأكثر مبيعاً</span>
+                        <div class="product-overlay">
+                            <span class="view-details">شاهد التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">شمعة اللافندر</h3>
+                        <p class="product-fragrance">Lavender - lavender</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">150 MAD</span>
+                            <a href="https://wa.me/212656193337?text=مرحباً، أريد طلب شمعة اللافندر بسعر 150MAD"
+                                target="_blank" class="whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 - Rose -->
+                <div class="product-card" onclick="openProductModal('rose')">
+                    <div class="product-image">
+                        <div class="product-overlay">
+                            <span class="view-details">شاهد التفاصيل</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">شمعة الورود</h3>
+                        <p class="product-fragrance">Rose - وردي</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">180 MAD</span>
+                            <a href="https://wa.me/212656193337?text=مرحباً، أريد طلب شمعة الورود بسعر 180MAD"
+                                target="_blank" class="whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="frame-candle">
+                            <div class="frame-candle-body"></div>
+                            <div class="frame-candle-flame"></div>
+                        </div>
+                    </div>
+                    <div class="experience-badge">
+                        <span class="years">+3</span>
+                        <span class="text">سنوات خبرة</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-subtitle">عن متجرنا</span>
+                    <h2 class="section-title">شموع سفّاء</h2>
+                    <p>
+                        متجر سفّاء للشموع هو وجهتكم الأولى للحصول على أجود أنواع الشموع العطرية
+                        المصنوعة يدوياً بأحب الروائح الطبيعية.
+                    </p>
+                    <ul class="about-features">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>شمع طبيعي 100%</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>زيوت عطرية طبيعية</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>صناعة يدوية فاخرة</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">تواصل معنا</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">تواصل معنا</span>
+                <h2 class="section-title">نحن هنا لخدمتك</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <a href="https://wa.me/212656193337" target="_blank" class="contact-link">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>واتساب</h4>
+                                <p>+212 656 193 337</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://instagram.com/safaecandles" target="_blank" class="social-link"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com/safaecandles" target="_blank" class="social-link"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://wa.me/212656193337" target="_blank" class="social-link"><i
+                                class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="الاسم" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="البريد الإلكتروني" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="رسالتك..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <div class="logo">
+                            <span class="logo-icon">🕯️</span>
+                            <div class="logo-text">
+                                <h1>Saffae Candle's</h1>
+                                <p>Premium Candles</p>
+                            </div>
+                        </div>
+                        <p class="footer-description">
+                            متجركم الأول لأجود الشموع العطرية المصنوعة يدوياً.
+                        </p>
+                    </div>
+                    <div class="footer-links">
+                        <h4>روابط سريعة</h4>
+                        <ul>
+                            <li><a href="#home">الرئيسية</a></li>
+                            <li><a href="#products">المنتجات</a></li>
+                            <li><a href="#about">عن المتجر</a></li>
+                            <li><a href="#contact">اتصل بنا</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-newsletter">
+                        <h4>النشرة البريدية</h4>
+                        <p>اشترك للحصول على آخر العروض</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="بريدك الإلكتروني">
+                            <button type="submit">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 Saffae Candle's. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>index
